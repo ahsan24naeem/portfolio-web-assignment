@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ahsan Naeem | CV</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="images/favicon.ico" />
+</head>
+<body>
+  <input type="checkbox" id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" />
+  <div class="page">
+    <nav class="top-nav">
+      <img class="nav-image" src="images/favicon.ico" alt="">
+      <label class="toggle" for="theme-toggle">
+        <span>Light</span>
+        <span class="switch"></span>
+        <span>Dark</span>
+      </label>
+    </nav>
+    <header class="header">
+      <div class="header-left">
+        <div class="photo">
+          <img src="images/pfp.png" alt="Ahsan Naeem" />
+        </div>
+        <div class="title-block">
+          <h1>Ahsan Naeem</h1>
+          <p class="subtitle">Computer Science Student | AI & Web Development</p>
+          <p class="location">Lahore, Pakistan</p>
+          <div class="cta-row">
+            <a class="btn" href="assets/resume.pdf" download>Download CV</a>
+            <a class="btn ghost" href="#contact">Contact</a>
+          </div>
+          <!-- Replace the PDF file with your finalized CV file name. -->
+        </div>
+      </div>
+      <div class="header-right">
+        <input type="checkbox" id="links-toggle" class="links-toggle" aria-label="Toggle quick links" />
+        <label class="links-toggle-btn" for="links-toggle">
+          <ion-icon name="chevron-down-outline"></ion-icon>
+          <span>Links</span>
+        </label>
+        <div class="quick-links">
+          <a class="with-icon" href="mailto:ahsan24naeem@gmail.com">
+            <ion-icon name="mail-outline"></ion-icon>
+            <span>ahsan24naeem@gmail.com</span>
+          </a>
+          <a class="with-icon" href="tel:+923248403266">
+            <ion-icon name="call-outline"></ion-icon>
+            <span>+92 324 8403266</span>
+          </a>
+          <a class="with-icon" href="https://github.com/ahsan24naeem" target="_blank" rel="noreferrer">
+            <ion-icon name="logo-github"></ion-icon>
+            <span>github.com/ahsan24naeem</span>
+          </a>
+          <a class="with-icon" href="https://linkedin.com/in/ahsan24naeem" target="_blank" rel="noreferrer">
+            <ion-icon name="logo-linkedin"></ion-icon>
+            <span>linkedin.com/in/ahsan24naeem</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="card" id="about">
+        <h2>About Me</h2>
+        <p>
+          Motivated Computer Science student with a strong foundation in artificial intelligence and web development.
+          I enjoy building scalable, real-world applications and continuously improving my practical skills through
+          projects and collaborations.
+        </p>
+      </section>
+
+      <section class="card" id="education">
+        <h2>Education</h2>
+        <div class="timeline">
+          <div class="item">
+            <div class="item-head">
+              <h3>BS Computer Science</h3>
+              <span>2023-2027 (Expected)</span>
+            </div>
+            <p>FAST-NUCES, Lahore — CGPA: 3.6 (Dean's List)</p>
+          </div>
+          <div class="item">
+            <div class="item-head">
+              <h3>A-Levels</h3>
+              <span>2018-2023</span>
+            </div>
+            <p>LGS-JT - 3 A's, 100% Merit Scholarship</p>
+          </div>
+          <div class="item">
+            <div class="item-head">
+              <h3>O-Levels</h3>
+              <span></span>
+            </div>
+            <p>LGS-JT - 8 A's & A*'s</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="skills">
+        <h2>Skills</h2>
+        <div class="pill-row">
+          <span class="pill">C++ (Advanced)</span>
+          <span class="pill">C</span>
+          <span class="pill">Python</span>
+          <span class="pill">Java</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">PHP</span>
+          <span class="pill">React</span>
+          <span class="pill">Node.js</span>
+          <span class="pill">SQL</span>
+        </div>
+      </section>
+
+      <section class="card" id="experience">
+        <h2>Experience</h2>
+        <div class="timeline">
+          <div class="item">
+            <div class="item-head">
+              <h3>Web-App Developer (Shopify) — MiskApps, Lahore</h3>
+              <span>Sep 2025 - Present</span>
+            </div>
+            <p>Building Shopify full stack apps using PHP and ReactJS.</p>
+          </div>
+          <div class="item">
+            <div class="item-head">
+              <h3>Teaching Assistant (Programming Fundamentals) — FAST-NUCES</h3>
+              <span>Sep 2025 - Dec 2025</span>
+            </div>
+            <p>Assisted with evaluations and mentored students in C++ programming.</p>
+          </div>
+          <div class="item">
+            <div class="item-head">
+              <h3>Intern (Volunteer) — Systems Limited, Lahore</h3>
+              <span>Jun 2025 - Jul 2025</span>
+            </div>
+            <p>Worked as a frontend web developer and strengthened ReactJS skills.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="projects">
+        <h2>Projects</h2>
+        <div class="timeline">
+          <div class="item">
+            <div class="item-head">
+              <h3>Lost & Found Website</h3>
+              <span>Next, React, Node, MSSQL</span>
+            </div>
+            <p>Full-stack web application for reporting and recovering lost items.</p>
+          </div>
+          <div class="item">
+            <div class="item-head">
+              <h3>POS System</h3>
+              <span>PyQt6, SQLAlchemy</span>
+            </div>
+            <p>Desktop POS with inventory tracking and billing.</p>
+          </div>
+          <div class="item">
+            <div class="item-head">
+              <h3>CV Recommender System</h3>
+              <span>Python, NLP</span>
+            </div>
+            <p>Recommendation engine that ranks resumes by job relevance.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" id="certifications">
+        <h2>Certifications</h2>
+        <ul class="list">
+          <li>Python for Everybody — University of Michigan (2025)</li>
+          <li>Generative AI Fundamentals — IBM (2025)</li>
+        </ul>
+      </section>
+
+      <section class="card" id="extracurricular">
+        <h2>Extracurricular</h2>
+        <ul class="list">
+          <li>Manager, Career Counseling Society at FAST</li>
+          <li>Participant in academic competitions — NASCON, SOFTEC, etc.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="scores">
+        <h2>Test Scores</h2>
+        <p>IELTS: 7.5 Bands (Aug 2023)</p>
+      </section>
+
+      <section class="card" id="contact">
+        <!-- <h2>Contact</h2> -->
+        <div class="contact-grid">
+          <form class="contact-form" action="https://docs.google.com/forms/d/e/1FAIpQLSej7_xQwqI9DAqkAEOJ8EPyc4KtgAsHzOpAT5S-JJ1J7Cy3Ng/formResponse" method="POST" target="_blank">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="entry.1977870170" type="text" placeholder="Your name" required />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="entry.61265843" type="email" placeholder="Your email" required />
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="entry.613595688" rows="4" placeholder="How can I help?" required></textarea>
+            </div>
+            <button class="btn" type="submit">Send</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Ahsan Naeem</p>
+    </footer>
+  </div>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
